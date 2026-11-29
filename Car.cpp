@@ -1,5 +1,5 @@
 // Farida Khusanova
-// CIS 1202 - Section: ___
+// CIS 1202 - Section: 501
 // November 29, 2026
 
 #include "Car.h"
